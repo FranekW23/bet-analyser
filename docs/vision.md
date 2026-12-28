@@ -2,8 +2,8 @@
 
 ## Problem i użytkownik
 
-Aplikacja jest dla osób które interesują się piłką nożną i analizą meczów oraz lubią łączyć pasję z hobbystycznym obstawianiem meczów.
-Dziś, aby ocenić, czy kurs jest wiarygodny muszą spędzić wiele czasu na analizie i samodzielnym przeglądaniu każdej statystyki, aby znaleźć dobre typy.
+Aplikacja jest dla osób, które interesują się piłką nożną i analizą meczów oraz lubią łączyć pasję z hobbystycznym obstawianiem meczów.
+Dziś, aby ocenić, czy kurs jest uczciwy, muszą spędzić wiele czasu na analizie i samodzielnym przeglądaniu każdej statystyki, aby znaleźć dobre typy.
 Zadaniem aplikacji jest ułatwienie i przyspieszenie tego etapu.
 
 
@@ -24,8 +24,25 @@ Model uczy się na historycznych wynikach, kursy pochodzą z zewnętrznego źró
 - **porównanie kursów kilku polskich bukmacherów:** aplikacja sprawdzi, u którego bukmachera kurs jest najkorzystniejszy.
 
 
-
-
 ## Miara sukcesu
 
+**Model:**
+- Uczy się na sezonach do 2024/2025, sprawdzany na zakończonych meczach w sezonie 2025/2026
+- Ma niższy log loss niż stałe szanse 1/X/2
+- Porównuje wynik z kursami bez marży i opisuje go nawet w przypadku własnej porażki
+
+**Aplikacja:**
+- Użytkownik widzi mecze danego dnia, szanse modelu, kurs bez marży i kurs
+- Aplikacja działa jako publiczny link
+- Kursy są aktualizowane raz dziennie
+
 ## Ryzyka
+
+**Dane**
+- Darmowe źródło kursów może okazać się płatne, zmienić limity lub przestać działać. Pobieranie danych będzie osobnym modułem.
+
+**Model**
+- w MVP nie uwzględnia składów ani kontuzji, więc może się mylić
+
+**Prawo**
+- Aplikacja to narzędzie analityczne z oznaczeniem +18 i informacją o ryzyku uzależnienia, a nie promocja, ani zachęta do hazardu
